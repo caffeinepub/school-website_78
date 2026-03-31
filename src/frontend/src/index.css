@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Page background: white */
+    --background: 1 0 0;
+    --foreground: 0.16 0.02 255;
+
+    /* Cards: white */
+    --card: 1 0 0;
+    --card-foreground: 0.16 0.02 255;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.16 0.02 255;
+
+    /* Primary: gold #B08A3A -> oklch approx 0.62 0.10 78 */
+    --primary: 0.62 0.1 78;
+    --primary-foreground: 1 0 0;
+
+    /* Secondary: navy #0B2A45 -> oklch approx 0.22 0.05 245 */
+    --secondary: 0.22 0.05 245;
+    --secondary-foreground: 1 0 0;
+
+    /* Muted: light gray #F3F5F7 */
+    --muted: 0.97 0.005 255;
+    --muted-foreground: 0.48 0.01 255;
+
+    /* Accent: gold tint */
+    --accent: 0.94 0.03 78;
+    --accent-foreground: 0.62 0.1 78;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    /* Border: #E5E7EB */
+    --border: 0.92 0.005 255;
+    --input: 0.92 0.005 255;
+    --ring: 0.62 0.1 78;
+
+    --chart-1: 0.62 0.1 78;
+    --chart-2: 0.22 0.05 245;
+    --chart-3: 0.55 0.12 150;
+    --chart-4: 0.75 0.15 60;
+    --chart-5: 0.45 0.08 200;
+
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.16 0.02 255;
+    --sidebar-primary: 0.62 0.1 78;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.97 0.005 255;
+    --sidebar-accent-foreground: 0.16 0.02 255;
+    --sidebar-border: 0.92 0.005 255;
+    --sidebar-ring: 0.62 0.1 78;
+
+    /* Custom tokens */
+    --gold: 0.62 0.1 78;
+    --gold-hover: 0.56 0.11 78;
+    --navy: 0.22 0.05 245;
+    --navy-dark: 0.16 0.04 245;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .bg-gold {
+    background-color: oklch(var(--gold));
+  }
+  .bg-gold-hover:hover {
+    background-color: oklch(var(--gold-hover));
+  }
+  .text-gold {
+    color: oklch(var(--gold));
+  }
+  .bg-navy {
+    background-color: oklch(var(--navy));
+  }
+  .text-navy {
+    color: oklch(var(--navy));
+  }
+  .border-gold {
+    border-color: oklch(var(--gold));
+  }
+  .section-alt {
+    background-color: oklch(0.97 0.005 255);
+  }
+}
